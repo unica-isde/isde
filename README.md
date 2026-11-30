@@ -45,6 +45,7 @@
 21. [Containers, Deployment and Observability](https://github.com/unica-isde/isde/blob/master/slides/21-Containers-Deployment-and-Observability.pdf)
 22. [Architecture in Practice](https://github.com/unica-isde/isde/blob/master/slides/22-Architecture-in-Practice.pdf)
 23. [Designing APIs with FastAPI](https://github.com/unica-isde/isde/blob/master/slides/23-Designing-APIs-with-FastAPI.pdf)
+24. [LLMs for Developers](https://github.com/unica-isde/isde/blob/master/slides/24-LLMs-for-Developers.pdf)
 
 **Tutor**
 
