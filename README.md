@@ -53,6 +53,7 @@
 29. [Making LLM Systems Production-Grade](https://github.com/unica-isde/isde/blob/master/slides/29-Making-LLM-Systems-Production-Grade.pdf)
 
 **Seminars**
+
 30. [Security of AI Systems (held by Hicham Eddoubi)](https://github.com/unica-isde/isde/blob/master/seminars/AI_Security_Seminar.pdf)
 
 **Tutor**
