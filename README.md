@@ -52,10 +52,9 @@
 28. [Agents and the Model Context Protocol](https://github.com/unica-isde/isde/blob/master/slides/28-Agents-and-the-Model-Context-Protocol.pdf)
 29. [Making LLM Systems Production-Grade](https://github.com/unica-isde/isde/blob/master/slides/29-Making-LLM-Systems-Production-Grade.pdf)
 
+**Seminars**
+30. [Security of AI Systems (held by Hicham Eddoubi)](https://github.com/unica-isde/isde/blob/master/seminars/AI_Security_Seminar.pdf)
+
 **Tutor**
 
-Tutoring sessions will start as soon as schedules are agreed with the tutor.
-
-1. [Python basics](https://github.com/unica-isde/isde/blob/master/tutor/isde_tutoring_01.pdf)
-2. [Advanced python](https://github.com/unica-isde/isde/blob/master/tutor/isde_tutoring_02.pdf)
-
+Tutoring sessions material can be found in the course Teams.
